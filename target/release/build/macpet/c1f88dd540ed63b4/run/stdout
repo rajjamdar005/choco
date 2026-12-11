@@ -1,9 +1,0 @@
-cargo:rustc-link-lib=framework=Cocoa
-cargo:rustc-link-lib=framework=Foundation
-cargo:rustc-link-lib=framework=CoreFoundation
-cargo:rustc-link-lib=framework=CoreGraphics
-cargo:rustc-link-lib=framework=IOKit
-cargo:rustc-link-lib=framework=QuartzCore
-cargo:rustc-link-lib=framework=LocalAuthentication
-cargo:rustc-link-lib=framework=AudioToolbox
-cargo:rustc-link-lib=objc
